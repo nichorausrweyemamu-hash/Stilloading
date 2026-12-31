@@ -47,4 +47,5 @@ frontend environment files or source control.
 
 ## Implementation status
 
-Phase 0 (discovery and technical blueprint) is in progress.
+Phase 0 (discovery and technical blueprint) is complete and approved.
+Phase 1 (brand shell and storefront foundation) is complete in local review.
