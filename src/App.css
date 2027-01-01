@@ -261,6 +261,180 @@
   font-size: 12px;
 }
 
+.catalogue-page {
+  min-height: 520px;
+  padding: 96px 32px;
+}
+
+.catalogue-header {
+  margin-bottom: 32px;
+}
+
+.catalogue-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 16px;
+  max-width: 860px;
+  margin-bottom: 24px;
+}
+
+.catalogue-controls label,
+.product-form label {
+  display: grid;
+  gap: 8px;
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.catalogue-controls input,
+.catalogue-controls select,
+.product-form input,
+.product-form select {
+  min-height: 48px;
+  border: 1px solid #77766f;
+  border-radius: 0;
+  padding: 0 12px;
+  background: #fff;
+  color: #171717;
+  font: inherit;
+  font-size: 14px;
+  text-transform: none;
+}
+
+.text-button {
+  margin-top: 16px;
+  border: 0;
+  border-bottom: 1px solid #171717;
+  padding: 8px 0;
+  background: transparent;
+  color: #171717;
+  cursor: pointer;
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+  text-transform: uppercase;
+}
+
+.admin-shell {
+  min-height: 620px;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  background: #f0ede5;
+}
+
+.admin-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 32px 20px;
+  background: #171717;
+  color: #f0ede5;
+}
+
+.admin-nav a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #77766f;
+  color: inherit;
+  text-decoration: none;
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.admin-nav a.active {
+  color: #b7f34a;
+}
+
+.admin-content {
+  min-width: 0;
+  padding: 48px 32px 96px;
+}
+
+.admin-content h1 {
+  margin: 12px 0 24px;
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(48px, 7vw, 84px);
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.setup-banner {
+  border-left: 6px solid #b7f34a;
+  padding: 20px;
+  background: #e8e4da;
+}
+
+.setup-banner strong {
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+  text-transform: uppercase;
+}
+
+.setup-banner p {
+  margin: 8px 0 0;
+  color: #77766f;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.admin-card {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #77766f;
+  padding: 16px;
+  background: #fff;
+}
+
+.admin-card p,
+.admin-card span {
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.admin-card strong {
+  font-size: 36px;
+}
+
+.product-form {
+  max-width: 760px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.product-form .checkbox-label,
+.product-form .primary-button,
+.product-form .form-message {
+  grid-column: 1 / -1;
+}
+
+.checkbox-label {
+  grid-auto-flow: column;
+  grid-template-columns: 20px 1fr;
+  align-items: center;
+  justify-content: start;
+  text-transform: none;
+}
+
+.checkbox-label input {
+  width: 20px;
+  min-height: 20px;
+}
+
+.form-message {
+  margin: 0;
+  color: #77766f;
+}
+
 .tracking-form {
   display: grid;
   gap: 20px;
@@ -387,6 +561,52 @@
 
   .collection-preview > div {
     padding: 32px 20px;
+  }
+
+  .catalogue-page {
+    padding: 64px 16px;
+  }
+
+  .catalogue-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    padding: 16px;
+  }
+
+  .admin-nav .section-index {
+    grid-column: 1 / -1;
+  }
+
+  .admin-nav a {
+    min-height: 40px;
+    overflow-wrap: anywhere;
+  }
+
+  .admin-content {
+    padding: 32px 16px 64px;
+  }
+
+  .admin-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .product-form {
+    grid-template-columns: 1fr;
+  }
+
+  .product-form .checkbox-label,
+  .product-form .primary-button,
+  .product-form .form-message {
+    grid-column: 1;
   }
 
   .site-footer {

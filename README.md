@@ -48,4 +48,6 @@ frontend environment files or source control.
 ## Implementation status
 
 Phase 0 (discovery and technical blueprint) is complete and approved.
-Phase 1 (brand shell and storefront foundation) is complete in local review.
+Phase 1 (brand shell and storefront foundation) is complete and committed.
+Phase 2 (local catalogue and admin UI foundations) is complete; live Firebase
+catalogue operations remain blocked until a project and credentials are provided.

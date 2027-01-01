@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink, Route, Routes } from 'react-router-dom'
+import { CataloguePage } from './features/catalogue/CataloguePage'
+import { AdminPage } from './features/admin/AdminPage'
 import './App.css'
 
 type Language = 'en' | 'sw'
@@ -92,7 +94,8 @@ function Shell() {
       <main>
         <Routes>
           <Route path="/" element={<Home language={language} />} />
-          <Route path="/shop" element={<Shop language={language} />} />
+          <Route path="/shop" element={<CataloguePage language={language} />} />
+          <Route path="/admin/*" element={<AdminPage />} />
           <Route path="/about" element={<TextPage title={language === 'en' ? 'Built in progress.' : 'Tumejengwa hatua kwa hatua.'} />} />
           <Route path="/size-guide" element={<TextPage title={language === 'en' ? 'Size guide' : 'Mwongozo wa saizi'} />} />
           <Route path="/faq" element={<TextPage title="FAQ / Maswali" />} />
@@ -158,20 +161,6 @@ function Home({ language }: { language: Language }) {
         </div>
       </section>
     </>
-  )
-}
-
-function Shop({ language }: { language: Language }) {
-  const sw = language === 'sw'
-  return (
-    <section className="content-page">
-      <p className="section-index">SHOP / ALL PRODUCTS</p>
-      <h1>{sw ? 'Duka' : 'Shop'}</h1>
-      <div className="empty-state">
-        <strong>LOADING / 072</strong>
-        <p>{sw ? 'Hakuna bidhaa zilizochapishwa bado.' : 'No products have been published yet.'}</p>
-      </div>
-    </section>
   )
 }
 
