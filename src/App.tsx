@@ -45,6 +45,11 @@ function Shell() {
 
   return (
     <div className="site-shell">
+      <div className="announcement-bar">
+        <span>INDEPENDENT STREETWEAR / TANZANIA</span>
+        <span>NOT FINISHED. NOT FORGOTTEN.</span>
+        <span>PROGRESS IS PERSONAL</span>
+      </div>
       <header className="site-header">
         <Wordmark />
         <button
@@ -125,40 +130,73 @@ function Home({ language }: { language: Language }) {
   return (
     <>
       <section className="hero-section">
-        <div className="hero-grid" aria-hidden="true" />
         <div className="hero-copy">
-          <p className="eyebrow">INDEPENDENT STREETWEAR / TANZANIA</p>
-          <h1>{sw ? 'Sijamaliza bado.' : 'NOT FINISHED.'}<br /><span>{sw ? 'Siimesahau.' : 'NOT FORGOTTEN.'}</span></h1>
+          <p className="eyebrow"><span className="lime-dot" /> {sw ? 'KUTOKA TANZANIA, KWA WANAOENDELEA' : 'MADE IN TANZANIA / FOR THE IN-BETWEEN'}</p>
+          <h1>
+            {sw ? <>SIJAMALIZA<br /><span>BADO.</span></> : <>NOT<br />FINISHED<span>.</span><br /><em>NOT FORGOTTEN.</em></>}
+          </h1>
           <p className="hero-lede">
             {sw
               ? 'Mavazi kwa watu wanaoendelea kujenga ndoto zao.'
-              : 'For creative people, dreamers and independent thinkers.'}
+              : 'A uniform for the becoming. For dreamers, makers and anyone still figuring it out.'}
           </p>
-          <Link className="primary-button" to="/shop">{sw ? 'Fungua duka' : 'Enter the shop'} <span aria-hidden="true">→</span></Link>
+          <div className="hero-actions">
+            <Link className="primary-button" to="/shop">{sw ? 'Fungua duka' : 'Explore the collection'} <span aria-hidden="true">↗</span></Link>
+            <span className="hero-note">{sw ? 'HATUA KWA HATUA' : 'DROP 001 / COMING INTO FOCUS'}</span>
+          </div>
         </div>
-        <div className="progress-sign" aria-hidden="true">
-          <span>STILL_LOADING</span>
-          <strong>72%</strong>
+        <div className="hero-art" aria-label="STILL LOADING progress graphic">
+          <div className="art-topline"><span>SL / 001</span><span>IN PROGRESS</span></div>
+          <div className="art-emblem">
+            <span className="emblem-ring" />
+            <span className="emblem-cross">SL</span>
+            <span className="emblem-caption">STILL<br />BECOMING</span>
+          </div>
+          <div className="art-bottomline">
+            <div><span>LOADING STATUS</span><strong>72%</strong></div>
+            <div className="progress-track"><span /></div>
+            <span className="art-coordinate">DAR ES SALAAM · TZ</span>
+          </div>
         </div>
+        <span className="hero-index">01 — 03</span>
       </section>
 
       <section className="manifesto-section">
-        <p className="section-index">001 / PROGRESS IS PERSONAL</p>
-        <h2>{sw ? 'Kwa watu ambao bado wako njiani.' : 'For the ones still becoming.'}</h2>
-        <p>
-          {sw
-            ? 'Tunaunda mavazi kwa hatua. Si tu ya kuvaa — ni utambulisho unaoendelea kukua.'
-            : 'We make for the in-between. The unfinished. The future-facing. Different by design.'}
-        </p>
+        <div className="manifesto-mark">SL<span>.</span></div>
+        <div className="manifesto-copy">
+          <p className="section-index">001 / A NOTE TO THE NOT-YET</p>
+          <h2>{sw ? 'Bado uko njiani. Hapo ndipo penye maana.' : 'You are not behind. You are becoming.'}</h2>
+          <p>
+            {sw
+              ? 'Kwa watu wanaojenga ndoto zao hatua kwa hatua. Vaa safari yako.'
+              : 'For the ones building something before anyone else can see it. Progress is personal. Wear yours.'}
+          </p>
+        </div>
+        <span className="manifesto-aside">MAMBO BADO<br />/ STILL IN MOTION</span>
       </section>
 
       <section className="collection-preview">
-        <div>
-          <p className="section-index">THE LOADING COLLECTION / 001</p>
-          <h2>{sw ? 'Duka bado linaandaliwa.' : 'The collection is loading.'}</h2>
-          <p>{sw ? 'Bidhaa halisi zitaongezwa na mmiliki.' : 'Real products will appear here when the owner publishes them.'}</p>
-          <Link className="text-link" to="/shop">{sw ? 'Tazama duka' : 'View shop'} →</Link>
+        <div className="collection-heading">
+          <div>
+            <p className="section-index">THE LOADING COLLECTION / 001</p>
+            <h2>{sw ? 'Kila kitu kwa wakati wake.' : 'First things first.'}</h2>
+          </div>
+          <Link className="text-link" to="/shop">{sw ? 'Fungua duka' : 'Shop all'} <span>↗</span></Link>
         </div>
+        <div className="collection-empty">
+          <div className="empty-number">001</div>
+          <div>
+            <strong>{sw ? 'KITU KIZURI KINAKUJA.' : 'SOMETHING GOOD IS LOADING.'}</strong>
+            <p>{sw ? 'Bidhaa zitaonekana hapa baada ya kuchapishwa.' : 'The first pieces will appear here once they are ready. No rush. No pretending.'}</p>
+          </div>
+          <span className="empty-status"><i /> {sw ? 'INAENDELEA' : 'IN THE WORKS'}</span>
+        </div>
+      </section>
+
+      <section className="closing-banner">
+        <p>STILL_LOADING <span>[72%]</span></p>
+        <h2>{sw ? 'Ndoto ziko kwenye ujenzi.' : 'Dreams under construction.'}</h2>
+        <Link to="/about">OUR STORY <span>↗</span></Link>
       </section>
     </>
   )
